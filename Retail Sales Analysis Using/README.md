@@ -18,15 +18,7 @@ An Exploratory Data Analysis (EDA) project focused on analyzing retail transacti
 
 The dataset contains 1,000 retail transactions and 9 original columns:
 
-- Transaction ID
-- Date
-- Customer ID
-- Gender
-- Age
-- Product Category
-- Quantity
-- Price per Unit
-- Total Amount
+Transaction ID | Date | Customer ID | Gender | Age | Product Category | Quantity | Price per Unit | Total Amount
 
 ## Project Workflow
 
